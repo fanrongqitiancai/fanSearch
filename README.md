@@ -15,11 +15,11 @@
 </p>
 
 <p align="center">
-  <a href="YOUR_MICROSOFT_STORE_URL">
+  <a href="https://apps.microsoft.com/detail/9njh6p1mxb8r">
     <strong>Get fanSearch from Microsoft Store</strong>
   </a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="YOUR_WEBSITE_URL">
+  <a href="https://asharing.uk/">
     Website
   </a>
 </p>
