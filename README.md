@@ -437,13 +437,13 @@ All demonstrations are available on YouTube.
 fanSearch is available through the Microsoft Store.
 
 <p align="center">
-  <a href="YOUR_MICROSOFT_STORE_URL">
-    <img src="docs/images/microsoft-store.png" width="260">
+  <a href="https://apps.microsoft.com/detail/9njh6p1mxb8r">
+    <img src="docs-images/microsoft-store-en.png" width="260">
   </a>
 </p>
 
 <p align="center">
-  <a href="YOUR_MICROSOFT_STORE_URL">
+  <a href="https://apps.microsoft.com/detail/9njh6p1mxb8r">
     <strong>Get fanSearch from Microsoft Store →</strong>
   </a>
 </p>
@@ -457,7 +457,7 @@ fanSearch uses **Freemius** for license and activation management.
 For users who purchase fanSearch through the direct distribution channel, licenses can be managed through Freemius.
 
 <p align="center">
-  <a href="YOUR_FREEMIUS_URL">
+  <a href="https://checkout.freemius.com/app/39497/plan/67813/">
     License & Activation →
   </a>
 </p>
