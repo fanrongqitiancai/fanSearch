@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs-images/hero.png" width="900">
+  <img src="docs-images/hero.png" width="50">
 </p>
 
 <h1 align="center">fanSearch</h1>
