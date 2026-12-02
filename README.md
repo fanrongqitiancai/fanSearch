@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/images/hero.png" width="900">
+  <img src="docs-images/hero.png" width="900">
 </p>
 
 <h1 align="center">fanSearch</h1>
@@ -100,7 +100,7 @@ or:
 fanSearch uses semantic matching to find content that is conceptually related to your query.
 
 <p align="center">
-  <img src="docs/images/semantic-search.png" width="850">
+  <img src="docs-images/semantic-search.png" width="850">
 </p>
 
 <details>
@@ -537,7 +537,7 @@ For users who purchase fanSearch through the direct distribution channel, licens
 只需要描述你想找的东西。
 
 <p align="center">
-  <img src="docs/images/semantic-search.png" width="850">
+  <img src="docs-images/语义搜索-中文.png" width="850">
 </p>
 
 <details>
@@ -600,7 +600,7 @@ fanSearch 的语义搜索**不仅支持中文**。
 fanSearch 将传统关键词搜索与 AI 语义搜索结合起来。
 
 <p align="center">
-  <img src="docs/images/keyword-search.png" width="850">
+  <img src="docs-images/关键词搜索-中文.png" width="850">
 </p>
 
 <details>
@@ -656,7 +656,7 @@ document-final-2.pdf
 fanSearch 可以帮助你发现重复文件，让你自己决定哪些文件应该保留。
 
 <p align="center">
-  <img src="docs/images/duplicate-files.png" width="850">
+  <img src="docs-images/重复文件-中文.png" width="850">
 </p>
 
 <details>
@@ -689,7 +689,7 @@ fanSearch 支持在索引过程中逐步建立可搜索的数据。
 随着更多文件完成索引，可搜索的内容也会不断增加。
 
 <p align="center">
-  <img src="docs/images/search-while-indexing.png" width="850">
+  <img src="docs-images/索引过程-中文.png" width="850">
 </p>
 
 <details>
@@ -862,13 +862,13 @@ fanSearch 并不是要用 AI 完全替代传统搜索。
 fanSearch 已发布到 Microsoft Store。
 
 <p align="center">
-  <a href="YOUR_MICROSOFT_STORE_URL">
-    <img src="docs/images/microsoft-store.png" width="260">
+  <a href="https://apps.microsoft.com/detail/9njh6p1mxb8r">
+    <img src="docs-images/microsoft-store.png" width="260">
   </a>
 </p>
 
 <p align="center">
-  <a href="YOUR_MICROSOFT_STORE_URL">
+  <a href="https://apps.microsoft.com/detail/9njh6p1mxb8r">
     <strong>从 Microsoft Store 获取 fanSearch →</strong>
   </a>
 </p>
@@ -882,7 +882,7 @@ fanSearch 使用 **Freemius** 管理许可证和激活。
 如果通过直接销售渠道购买 fanSearch，可以通过 Freemius 管理许可证。
 
 <p align="center">
-  <a href="YOUR_FREEMIUS_URL">
+  <a href="https://checkout.freemius.com/app/39497/plan/67813/">
     许可证与激活 →
   </a>
 </p>
@@ -904,13 +904,13 @@ fanSearch combines traditional full-text search with multilingual semantic searc
 ---
 
 <p align="center">
-  <a href="YOUR_MICROSOFT_STORE_URL">Microsoft Store</a>
+  <a href="https://apps.microsoft.com/detail/9njh6p1mxb8r">Microsoft Store</a>
   &nbsp; · &nbsp;
-  <a href="YOUR_FREEMIUS_URL">License</a>
+  <a href="https://checkout.freemius.com/app/39497/plan/67813/">License</a>
   &nbsp; · &nbsp;
-  <a href="YOUR_YOUTUBE_CHANNEL_URL">YouTube</a>
+  <a href="https://www.youtube.com/@thingno5212">YouTube</a>
   &nbsp; · &nbsp;
-  <a href="YOUR_WEBSITE_URL">Website</a>
+  <a href="https://asharing.uk/">Website</a>
 </p>
 
 <p align="center">
